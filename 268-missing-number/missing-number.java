@@ -1,15 +1,13 @@
 class Solution {
     public int missingNumber(int[] nums) {
-      int n = nums.length;
-      int expected = (n*(n+1))/2;
-      int cal = 0;
+        int n = nums.length;
 
-      for(int i=0;i<nums.length;i++){
-        cal = cal+nums[i];
+        int excepted = (n*(n+1))/2;
+        int actual =0;
 
-      }
-      int ans = (expected - cal);
-      return ans;
-
+        for(int i=0;i<nums.length;i++){
+            actual = actual + nums[i];
+        }
+        return excepted-actual;
     }
 }
